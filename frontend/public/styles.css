@@ -671,7 +671,7 @@ body {
 }
 
 @media (min-width: 768px) {
-    .audience-grid {
+    .agenda-grid {
         grid-template-columns: repeat(3, 1fr);
         gap: 2rem;
     }
