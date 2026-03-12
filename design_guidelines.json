@@ -1,0 +1,146 @@
+{
+  "project_metadata": {
+    "name": "Launch Elite Landing Page",
+    "type": "landing_page",
+    "tech_stack": ["HTML5", "Tailwind CSS (CDN)", "Vanilla JS"],
+    "theme": "dark_mode_neon"
+  },
+  "design_system": {
+    "colors": {
+      "background": {
+        "primary": "#000000",
+        "secondary": "#0A0A0A",
+        "card": "#111111",
+        "overlay": "rgba(0, 0, 0, 0.8)"
+      },
+      "text": {
+        "primary": "#FFFFFF",
+        "secondary": "#A1A1AA",
+        "muted": "#52525B",
+        "accent": "#D8B4FE"
+      },
+      "brand": {
+        "primary": "#8A2BE2",
+        "primary_hover": "#7C22D3",
+        "glow": "rgba(138, 43, 226, 0.5)",
+        "gradient_start": "#8A2BE2",
+        "gradient_end": "#4B0082"
+      },
+      "status": {
+        "error": "#EF4444",
+        "success": "#22C55E"
+      }
+    },
+    "typography": {
+      "font_family": {
+        "headings": "'Montserrat', sans-serif",
+        "body": "'Inter', sans-serif"
+      },
+      "weights": {
+        "regular": 400,
+        "medium": 500,
+        "bold": 700,
+        "black": 900
+      },
+      "sizes": {
+        "h1": "text-5xl md:text-7xl",
+        "h2": "text-3xl md:text-5xl",
+        "h3": "text-xl md:text-2xl",
+        "body": "text-base md:text-lg",
+        "small": "text-sm"
+      }
+    },
+    "spacing": {
+      "container_padding": "px-6 md:px-12 lg:px-24",
+      "section_gap": "py-20 md:py-32",
+      "element_gap": "gap-6 md:gap-8"
+    },
+    "effects": {
+      "glow_card": "0 0 20px rgba(138, 43, 226, 0.15)",
+      "glow_button": "0 0 15px rgba(138, 43, 226, 0.6)",
+      "glass": "backdrop-filter: blur(12px); background: rgba(17, 17, 17, 0.7); border: 1px solid rgba(255, 255, 255, 0.1);"
+    },
+    "border_radius": {
+      "card": "rounded-2xl",
+      "button": "rounded-full",
+      "input": "rounded-lg"
+    }
+  },
+  "assets": {
+    "images": [
+      {
+        "category": "hero_background",
+        "url": "https://images.unsplash.com/photo-1737629918399-45526c4f9264?crop=entropy&cs=srgb&fm=jpg&q=85",
+        "description": "Abstract neon purple fluid shapes on black background",
+        "usage": "Hero section background with overlay"
+      },
+      {
+        "category": "organizer_portrait",
+        "url": "https://images.unsplash.com/photo-1758876204286-ff72a71ef434?crop=entropy&cs=srgb&fm=jpg&q=85",
+        "description": "Confident man with glasses in dark setting",
+        "usage": "Organizer Jonathan Santos section (remove background via CSS mask or use circular crop)"
+      }
+    ],
+    "icons": {
+      "library": "Lucide Icons (via CDN or SVG)",
+      "mapping": {
+        "web_designer": "monitor",
+        "designer": "pen-tool",
+        "coproducer": "briefcase",
+        "whatsapp": "message-circle",
+        "check": "check-circle"
+      }
+    }
+  },
+  "layout_structure": {
+    "header": {
+      "type": "fixed",
+      "style": "glassmorphism",
+      "elements": ["Countdown Timer (Left/Center)", "CTA Button (Right)"],
+      "behavior": "Sticky top, z-index 50"
+    },
+    "hero": {
+      "alignment": "center",
+      "elements": ["H1 Headline", "Subheadline", "Primary CTA", "Background Image with Overlay"]
+    },
+    "audience_grid": {
+      "type": "grid",
+      "columns": "grid-cols-1 md:grid-cols-3",
+      "card_style": "Dark card with neon border glow on hover"
+    },
+    "whatsapp_form": {
+      "style": "Centered narrow container",
+      "elements": ["Name Input", "WhatsApp Input", "Submit Button"]
+    }
+  },
+  "implementation_instructions": {
+    "general": [
+      "Use Tailwind CSS via CDN for rapid prototyping if build step is not available, otherwise standard Tailwind config.",
+      "Ensure all text has sufficient contrast (APCA/WCAG AA).",
+      "Do NOT use pure transparent backgrounds for the sticky header; use a dark semi-transparent black with blur.",
+      "Add 'data-testid' to all interactive elements (buttons, inputs, forms)."
+    ],
+    "animations": [
+      "Use CSS transitions for hover states (transform, shadow, border-color).",
+      "Implement a simple JS countdown timer targeting March 18, 2026, 20:00.",
+      "Smooth scroll behavior for anchor links."
+    ],
+    "specific_components": {
+      "countdown": "Format: DD:HH:MM:SS. Font: Monospace or Tabular nums.",
+      "buttons": "Gradient background (Purple to Indigo). Hover: Scale 1.05 + Brightness 1.1.",
+      "inputs": "Dark background (#1A1A1A), Border (#333), Focus Border (#8A2BE2)."
+    }
+  },
+  "universal_guidelines": {
+    "do_not": [
+      "Do not use generic 'Inter' for headings; use 'Montserrat' for character.",
+      "Do not use gradients for text unless it is very large and readable.",
+      "Do not center everything; use grids for the features section."
+    ],
+    "must_do": [
+      "Mobile-first approach: Start with single column, expand to grid on md/lg screens.",
+      "Use generous padding (py-20) between sections.",
+      "Validate the WhatsApp form (ensure phone number format)."
+    ]
+  }
+}
