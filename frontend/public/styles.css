@@ -366,60 +366,115 @@ body {
     margin: 0 auto;
 }
 
-/* ========== Audience Section ========== */
-.audience {
+/* ========== Agenda Section ========== */
+.agenda {
     padding: 5rem 0;
     text-align: center;
 }
 
-.audience-grid {
+.agenda-subtitle {
+    color: var(--text-secondary);
+    font-size: 1.1rem;
+    max-width: 600px;
+    margin: -1.5rem auto 3rem;
+}
+
+.agenda-grid {
     display: grid;
     grid-template-columns: 1fr;
     gap: 1.5rem;
 }
 
-.audience-card {
+.agenda-card {
     background: var(--bg-card);
     border: 1px solid var(--border-color);
     border-radius: 1.5rem;
-    padding: 2.5rem 2rem;
+    padding: 0;
+    overflow: hidden;
     transition: all var(--transition-medium);
 }
 
-.audience-card:hover {
+.agenda-card:hover {
     border-color: rgba(138, 43, 226, 0.5);
     box-shadow: var(--glow-card);
     transform: translateY(-5px);
 }
 
-.audience-icon {
-    width: 70px;
-    height: 70px;
-    background: linear-gradient(135deg, var(--brand-gradient-start), var(--brand-gradient-end));
+.agenda-card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1.25rem 1.5rem;
+    background: linear-gradient(135deg, rgba(138, 43, 226, 0.15) 0%, rgba(75, 0, 130, 0.1) 100%);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.agenda-live-badge {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-weight: 600;
+    color: var(--text-accent);
+}
+
+.agenda-live-badge svg {
+    width: 20px;
+    height: 20px;
+    color: var(--brand-primary);
+}
+
+.agenda-lock {
+    width: 36px;
+    height: 36px;
+    background: rgba(138, 43, 226, 0.2);
     border-radius: 50%;
     display: flex;
     align-items: center;
     justify-content: center;
-    margin: 0 auto 1.5rem;
-    box-shadow: var(--glow-button);
 }
 
-.audience-icon svg {
-    width: 32px;
-    height: 32px;
-    color: var(--text-primary);
+.agenda-lock svg {
+    width: 18px;
+    height: 18px;
+    color: var(--text-muted);
 }
 
-.audience-card-title {
-    font-family: var(--font-heading);
-    font-size: 1.25rem;
-    font-weight: 700;
-    margin-bottom: 0.75rem;
+.agenda-card-content {
+    padding: 2rem 1.5rem;
 }
 
-.audience-card-desc {
-    color: var(--text-secondary);
+.agenda-locked-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+.agenda-locked-info svg {
+    width: 40px;
+    height: 40px;
+    color: var(--brand-primary);
+    opacity: 0.5;
+}
+
+.agenda-locked-info p {
+    color: var(--text-muted);
     font-size: 0.9375rem;
+    font-style: italic;
+}
+
+.agenda-card-footer {
+    padding: 1rem 1.5rem;
+    background: var(--bg-secondary);
+    border-top: 1px solid var(--border-color);
+}
+
+.agenda-status {
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--text-muted);
 }
 
 /* ========== Signup Section ========== */
