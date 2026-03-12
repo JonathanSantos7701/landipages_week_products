@@ -121,7 +121,7 @@ function initForm() {
         if (!isValid) return;
         
         // Build WhatsApp message
-        const message = encodeURIComponent(`Olá, sou ${name} e quero me inscrever no evento!`);
+        const message = encodeURIComponent(`Quero participar da Product Week e saber mais sobre o MBA`);
         const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${message}`;
         
         // Redirect to WhatsApp
