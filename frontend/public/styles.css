@@ -69,7 +69,9 @@ body {
 }
 
 .section-badge {
-    display: inline-block;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
     padding: 0.5rem 1rem;
     background: rgba(138, 43, 226, 0.15);
     border: 1px solid rgba(138, 43, 226, 0.3);
@@ -80,6 +82,11 @@ body {
     color: var(--text-accent);
     text-transform: uppercase;
     margin-bottom: 1rem;
+}
+
+.section-badge svg {
+    width: 14px;
+    height: 14px;
 }
 
 .section-title {
