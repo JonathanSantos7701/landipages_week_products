@@ -1,0 +1,12 @@
+{
+  "name": "launch-elite-landing",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "serve -s public -l 3000",
+    "build": "echo 'Static site - no build needed'"
+  },
+  "dependencies": {
+    "serve": "^14.2.1"
+  }
+}
